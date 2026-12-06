@@ -12,7 +12,7 @@ require (
 
 require (
 	github.com/google/uuid v1.6.0
-	github.com/labstack/echo/v4 v4.16.1
+	github.com/labstack/echo/v4 v4.16.3
 	// Fork of github.com/strukturag/libheif-go with a fix for building
 	// against libheif >= 1.19 (e.g. Alpine >= 3.21); switch back once
 	// https://github.com/strukturag/libheif-go/pull/TODO is merged upstream.
